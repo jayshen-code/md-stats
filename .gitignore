@@ -1,0 +1,11 @@
+# Python 缓存
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# 临时文件
+*.cleaned.md
